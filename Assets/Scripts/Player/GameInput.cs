@@ -19,4 +19,9 @@ public class GameInput : MonoBehaviour
       Vector2 inputVector = playerInputActions.Player.Move.ReadValue<Vector2>();
       return inputVector;
     }
+
+    public bool GetShootPressed()
+    {
+      return playerInputActions.Player.Shoot.IsPressed();
+    }
 }
