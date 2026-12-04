@@ -1,0 +1,821 @@
+fileFormatVersion: 2
+guid: 5d0e8d21621afe88ea8b660f7859db17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3319169291854645024
+    second: weap_0
+  - first:
+      213: -6712713958761152114
+    second: weap_1
+  - first:
+      213: -8516472627769665305
+    second: weap_2
+  - first:
+      213: -1359822330463505949
+    second: weap_3
+  - first:
+      213: -3282812438546768547
+    second: weap_4
+  - first:
+      213: -1035280651105346622
+    second: weap_5
+  - first:
+      213: 4089529891174276287
+    second: weap_6
+  - first:
+      213: 6905859023184047274
+    second: weap_7
+  - first:
+      213: -2589310808096310274
+    second: weap_8
+  - first:
+      213: -5792549296482012388
+    second: weap_9
+  - first:
+      213: -1215914418858172004
+    second: weap_10
+  - first:
+      213: 1943177076825957234
+    second: weap_11
+  - first:
+      213: -8061454352921033118
+    second: weap_12
+  - first:
+      213: -4971586872587730941
+    second: weap_13
+  - first:
+      213: 7184411368994424706
+    second: weap_14
+  - first:
+      213: -5376812012979086488
+    second: weap_15
+  - first:
+      213: 4414455791199542737
+    second: weap_16
+  - first:
+      213: -2951730646042296578
+    second: weap_17
+  - first:
+      213: 2020131068151197111
+    second: weap_18
+  - first:
+      213: 1904976667728610291
+    second: weap_19
+  - first:
+      213: -9131789864105571303
+    second: weap_20
+  - first:
+      213: -263193119231312838
+    second: weap_21
+  - first:
+      213: 146477162774584707
+    second: weap_22
+  - first:
+      213: -2373210517215629903
+    second: weap_23
+  - first:
+      213: 7809630880863014178
+    second: weap_24
+  - first:
+      213: 5344785659029039595
+    second: weap_25
+  - first:
+      213: -8108279142420173066
+    second: weap_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: weap_0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 357
+        width: 545
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e87e916d11ffe1d0800000000000000
+      internalID: -3319169291854645024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_1
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 335
+        width: 564
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e814c315836a7d2a0800000000000000
+      internalID: -6712713958761152114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_2
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 595
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8937a64496fc980800000000000000
+      internalID: -8516472627769665305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_3
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 329
+        width: 759
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1341b8bc0f02de0800000000000000
+      internalID: -1359822330463505949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_4
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 564
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d9f20fa7b1172d0800000000000000
+      internalID: -3282812438546768547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_5
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 549
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbd704abb1f1a1f0800000000000000
+      internalID: -1035280651105346622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_6
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 500
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcd8cdc4cde0c830800000000000000
+      internalID: 4089529891174276287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_7
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 455
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacafc9513a86df50800000000000000
+      internalID: 6905859023184047274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_8
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 403
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbf65ee98be01cd0800000000000000
+      internalID: -2589310808096310274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_9
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 385
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c133047ea1bbc9fa0800000000000000
+      internalID: -5792549296482012388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_10
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 401
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91eeaa3744302fe0800000000000000
+      internalID: -1215914418858172004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 389
+        width: 79
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273a4e7814d87fa10800000000000000
+      internalID: 1943177076825957234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_12
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 19
+        width: 685
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2668d193af5ff1090800000000000000
+      internalID: -8061454352921033118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_13
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 369
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300c9697410610bb0800000000000000
+      internalID: -4971586872587730941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 371
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287c031531824b360800000000000000
+      internalID: 7184411368994424706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_15
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 377
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b145636f9b165b0800000000000000
+      internalID: -5376812012979086488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 45
+        width: 621
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd5d1f372c434d30800000000000000
+      internalID: 4414455791199542737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_17
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 355
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efeb30acd985907d0800000000000000
+      internalID: -2951730646042296578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_18
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 353
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bde1ecd082f80c10800000000000000
+      internalID: 2020131068151197111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_19
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 353
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f30f51bf26df6a10800000000000000
+      internalID: 1904976667728610291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_20
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 47
+        width: 793
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c897a308d554180800000000000000
+      internalID: -9131789864105571303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_21
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 325
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cf3e4a043f85cf0800000000000000
+      internalID: -263193119231312838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_22
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 324
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dd2e61434680200800000000000000
+      internalID: 146477162774584707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_23
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 324
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd2420cb99a01fd0800000000000000
+      internalID: -2373210517215629903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_24
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 289
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dc2c0b8e1616c60800000000000000
+      internalID: 7809630880863014178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_25
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 307
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9270f2d3e7c2a40800000000000000
+      internalID: 5344785659029039595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weap_26
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe2658541b997f80800000000000000
+      internalID: -8108279142420173066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      weap_0: -3319169291854645024
+      weap_1: -6712713958761152114
+      weap_10: -1215914418858172004
+      weap_11: 1943177076825957234
+      weap_12: -8061454352921033118
+      weap_13: -4971586872587730941
+      weap_14: 7184411368994424706
+      weap_15: -5376812012979086488
+      weap_16: 4414455791199542737
+      weap_17: -2951730646042296578
+      weap_18: 2020131068151197111
+      weap_19: 1904976667728610291
+      weap_2: -8516472627769665305
+      weap_20: -9131789864105571303
+      weap_21: -263193119231312838
+      weap_22: 146477162774584707
+      weap_23: -2373210517215629903
+      weap_24: 7809630880863014178
+      weap_25: 5344785659029039595
+      weap_26: -8108279142420173066
+      weap_3: -1359822330463505949
+      weap_4: -3282812438546768547
+      weap_5: -1035280651105346622
+      weap_6: 4089529891174276287
+      weap_7: 6905859023184047274
+      weap_8: -2589310808096310274
+      weap_9: -5792549296482012388
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
