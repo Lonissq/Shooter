@@ -14,7 +14,7 @@ TagManager:
   - Player
   - Wall
   - Bullet
-  - 
+  - Weapon
   - 
   - 
   - 
@@ -41,20 +41,23 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: UI
-    uniqueID: 2206204887
-    locked: 0
-  - name: Player
-    uniqueID: 33338347
-    locked: 0
-  - name: Bullet
-    uniqueID: 2165533487
+  - name: Floor
+    uniqueID: 490758193
     locked: 0
   - name: Wall
     uniqueID: 3997064465
     locked: 0
-  - name: Floor
-    uniqueID: 490758193
+  - name: Bullet
+    uniqueID: 2165533487
+    locked: 0
+  - name: Player
+    uniqueID: 33338347
+    locked: 0
+  - name: Weapon
+    uniqueID: 1964009395
+    locked: 0
+  - name: UI
+    uniqueID: 2206204887
     locked: 0
   m_RenderingLayers:
   - Default
