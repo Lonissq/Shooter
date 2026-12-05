@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 367f95d08ebdb2b64a0d5a1b846c2de3, type: 3}
   m_Name: Five Seven
   m_EditorClassIdentifier: Assembly-CSharp::WeaponData
-  weaponName: 
-  weaponSprite: {fileID: 0}
-  bulletPrefab: {fileID: 0}
-  bulletSpeed: 15
-  fireRate: 0.2
-  damage: 10
+  weaponName: Five Seven
+  weaponSprite: {fileID: -6712713958761152114, guid: 5d0e8d21621afe88ea8b660f7859db17, type: 3}
+  bulletPrefab: {fileID: 2128394722954847127, guid: c4fc3fa9feaaee6f7887246130e42934, type: 3}
+  bulletSpeed: 50
+  fireRate: 0.18
+  damage: 22
   isAutomatic: 0
-  magazineSize: 30
-  reloadTime: 1.5
+  magazineSize: 20
+  reloadTime: 1.7
+  firePointOffset: {x: 0.91, y: 0.09, z: 0}

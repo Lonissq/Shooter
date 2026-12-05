@@ -14,4 +14,6 @@ public class WeaponData : ScriptableObject
 
     public int magazineSize = 30;
     public float reloadTime = 1.5f;
+
+    public Vector3 firePointOffset = new Vector3(0.8f, 0f, 0f);
 }

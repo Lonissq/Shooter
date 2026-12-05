@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 367f95d08ebdb2b64a0d5a1b846c2de3, type: 3}
   m_Name: Revolver
   m_EditorClassIdentifier: Assembly-CSharp::WeaponData
-  weaponName: 
-  weaponSprite: {fileID: 0}
-  bulletPrefab: {fileID: 0}
-  bulletSpeed: 15
-  fireRate: 0.2
-  damage: 10
+  weaponName: Revolver
+  weaponSprite: {fileID: -8516472627769665305, guid: 5d0e8d21621afe88ea8b660f7859db17, type: 3}
+  bulletPrefab: {fileID: 2128394722954847127, guid: c4fc3fa9feaaee6f7887246130e42934, type: 3}
+  bulletSpeed: 75
+  fireRate: 0.55
+  damage: 45
   isAutomatic: 0
-  magazineSize: 30
-  reloadTime: 1.5
+  magazineSize: 6
+  reloadTime: 3.2
+  firePointOffset: {x: 1.05, y: 0.1, z: 0}

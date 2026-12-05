@@ -17,6 +17,11 @@ public class PlayerShooting : MonoBehaviour
         currentWeapon = newWeapon;
         currentAmmo = currentWeapon.magazineSize;
         isReloading = false;
+
+        if (firePoint != null)
+        {
+            firePoint.localPosition = currentWeapon.firePointOffset;
+        }
     }
 
     void Update()
