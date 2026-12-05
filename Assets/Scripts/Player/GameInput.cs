@@ -20,8 +20,18 @@ public class GameInput : MonoBehaviour
       return inputVector;
     }
 
-    public bool GetShootPressed()
+    public bool GetShootHold()
     {
       return playerInputActions.Player.Shoot.IsPressed();
+    }
+
+    public bool GetShootTap()
+    {
+        return playerInputActions.Player.Shoot.WasPressedThisFrame();
+    }
+
+    public bool GetReloadPressed()
+    {
+        return playerInputActions.Player.Reload.WasPressedThisFrame();
     }
 }
