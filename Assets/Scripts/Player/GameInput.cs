@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GameInput : MonoBehaviour
 {
@@ -8,21 +9,19 @@ public class GameInput : MonoBehaviour
 
     private void Awake()
     {
-      Instance = this;
-
-      playerInputActions = new PlayerInputActions();
-      playerInputActions.Enable();
+        Instance = this;
+        playerInputActions = new PlayerInputActions();
+        playerInputActions.Enable();
     }
 
     public Vector2 GetMovementVector()
     {
-      Vector2 inputVector = playerInputActions.Player.Move.ReadValue<Vector2>();
-      return inputVector;
+        return playerInputActions.Player.Move.ReadValue<Vector2>();
     }
 
     public bool GetShootHold()
     {
-      return playerInputActions.Player.Shoot.IsPressed();
+        return playerInputActions.Player.Shoot.IsPressed();
     }
 
     public bool GetShootTap()
