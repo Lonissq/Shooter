@@ -18,7 +18,7 @@ public class PlayerMovement : NetworkBehaviour
     {
         if (IsOwner)
         {
-            var netTransform = GetComponent<NetworkTransform>();
+            NetworkTransform netTransform = GetComponent<NetworkTransform>();
             if (netTransform != null) netTransform.Interpolate = false;
         }
         
