@@ -4,14 +4,21 @@ using Unity.Netcode;
 
 public class PlayerShooting : NetworkBehaviour
 {
-    public WeaponData currentWeapon; 
+    // Текущее оружие
+    public WeaponData currentWeapon;
+    // Точка выстрела
     public Transform firePoint;
 
+    // Текущие колличество патронов
     public int currentAmmo { get; private set; }
+    // Задержка выстрела
     private float nextFireTime = 0f;
+    // Bool'евое значение перезарядки
     private bool isReloading = false;
+    // Время перезарядки
     private float reloadTimer = 0f;
-    
+
+    // Жизни игрока
     private PlayerHealth playerHealth;
 
     private void Awake()
