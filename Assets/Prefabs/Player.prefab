@@ -248,7 +248,7 @@ Transform:
   m_GameObject: {fileID: 8343275456818056617}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.22005, y: 0.56525, z: 0}
+  m_LocalPosition: {x: -1.5958, y: -0.0666, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -295,7 +295,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 2110532793
+  GlobalObjectIdHash: 3841166663
   InScenePlacedSourceGlobalObjectIdHash: 3572884386
   m_InScenePlacedDisabledByDefault: 0
   DeferredDespawnTick: 0
@@ -339,7 +339,6 @@ MonoBehaviour:
   ShowTopMostFoldoutHeaderGroup: 1
   currentWeapon: {fileID: 0}
   firePoint: {fileID: 4286255169865878177}
-  currentAmmo: 0
 --- !u!61 &3242576536445805135
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -374,7 +373,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0023595095, y: 0}
+  m_Offset: {x: 0.0023596287, y: 0.0015028119}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -384,7 +383,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.566066, y: 0.8820251}
+  m_Size: {x: 0.35079503, y: 0.633286}
   m_EdgeRadius: 0
 --- !u!114 &3080434252040627195
 MonoBehaviour:
