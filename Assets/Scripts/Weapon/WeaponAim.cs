@@ -31,7 +31,8 @@ public class WeaponAim : NetworkBehaviour
 
     void Update()
     {
-        if (!IsOwner) return; 
+        if (!IsOwner) return;
+        if (PauseMenuUI.IsGamePaused) return;
 
         Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
         Vector2 lookDir = mousePos - transform.position;

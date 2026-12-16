@@ -9,7 +9,15 @@ public class GameInput : MonoBehaviour
 
     private void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
+        DontDestroyOnLoad(gameObject);
+
         playerInputActions = new PlayerInputActions();
         playerInputActions.Enable();
     }
@@ -32,5 +40,10 @@ public class GameInput : MonoBehaviour
     public bool GetReloadPressed()
     {
         return playerInputActions.Player.Reload.WasPressedThisFrame();
+    }
+
+    public bool GetPausePressed()
+    {
+        return playerInputActions.Player.Pause.WasPressedThisFrame();
     }
 }

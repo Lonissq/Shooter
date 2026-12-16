@@ -8,30 +8,64 @@ public class WeaponManager : NetworkBehaviour
     public SpriteRenderer weaponSpriteRenderer; 
 
     private NetworkVariable<int> currentWeaponIndex = new NetworkVariable<int>(-1);
+    private NetworkVariable<int> weaponRefreshCounter = new NetworkVariable<int>(0);
 
     public override void OnNetworkSpawn()
     {
+        currentWeaponIndex.OnValueChanged += OnWeaponChanged;
+        weaponRefreshCounter.OnValueChanged += OnWeaponRefresh;
+
+        if (currentWeaponIndex.Value != -1)
+        {
+            OnWeaponChanged(-1, currentWeaponIndex.Value);
+        }
+
         if (IsServer)
         {
-            currentWeaponIndex.Value = Random.Range(0, allWeapons.Length);
+            RandomizeWeapon();
         }
-        
-        currentWeaponIndex.OnValueChanged += OnWeaponChanged;
-        
-        if (currentWeaponIndex.Value != -1) OnWeaponChanged(-1, currentWeaponIndex.Value);
     }
 
     public override void OnNetworkDespawn()
     {
         currentWeaponIndex.OnValueChanged -= OnWeaponChanged;
+        weaponRefreshCounter.OnValueChanged -= OnWeaponRefresh;
+    }
+
+    public void RandomizeWeapon()
+    {
+        if (!IsServer || allWeapons == null || allWeapons.Length == 0) return;
+
+        int newIndex = Random.Range(0, allWeapons.Length);
+
+        if (allWeapons.Length > 1 && newIndex == currentWeaponIndex.Value)
+        {
+            newIndex = (newIndex + 1) % allWeapons.Length;
+        }
+
+        currentWeaponIndex.Value = newIndex;
+        weaponRefreshCounter.Value++;
     }
 
     private void OnWeaponChanged(int oldIndex, int newIndex)
     {
-        if (newIndex < 0 || newIndex >= allWeapons.Length) return;
+        ApplyWeapon(newIndex);
+    }
 
-        WeaponData selectedWeapon = allWeapons[newIndex];
-        playerShooting.EquipWeapon(selectedWeapon);
+    private void OnWeaponRefresh(int oldVal, int newVal)
+    {
+        ApplyWeapon(currentWeaponIndex.Value);
+    }
+
+    private void ApplyWeapon(int index)
+    {
+        if (index < 0 || index >= allWeapons.Length) return;
+
+        WeaponData selectedWeapon = allWeapons[index];
+        if (playerShooting != null)
+        {
+            playerShooting.EquipWeapon(selectedWeapon);
+        }
 
         if (weaponSpriteRenderer != null && selectedWeapon.weaponSprite != null)
         {

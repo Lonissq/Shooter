@@ -48,7 +48,7 @@ public class Bullet : NetworkBehaviour
                 if (hitPlayer != null)
                 {
                     if (hitPlayer.OwnerClientId == shooterClientId.Value) continue; 
-                    hitPlayer.TakeDamage(damage);
+                    hitPlayer.TakeDamage(damage, shooterClientId.Value);
                     DestroyBullet(); 
                     return;
                 }
